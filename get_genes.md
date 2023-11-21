@@ -1,0 +1,13 @@
+The script `r_scripts/support_scripts/get_Genes_From_SNP.R` uses the *R* package `biomaRt` and `ensembl` database to retrieve gene names/symbols (+ ensembl gene ID, entrez gene ID, start and end position) corresponding to the **input list of SNPs**.
+
+To use `get_Genes_From_SNP.R` you need to open it and modify the configuration parameters (or provide an analogous external `config.r` file):
+
+- species: e.g. *human*, *sheep* etc. (no hard rules on format, this is used as a **label**)
+- basefolder: path to project folder (other paths and filenames are constructed relative to this base folder)
+- inpfile: name/path to input file
+- outfile: name/path to output file
+- biomart_db: usually **"ensembl"** (other possible values include: *genes*, *snps*, *regulation*)
+- mirror_db: mirror to connect to in case the default `www.ensembl.org` is out of service (e.g. `uswest.ensembl.org`)
+- ensembl_genome: the species database to use (e.g. oaries_gene_ensembl)
+- window
+
