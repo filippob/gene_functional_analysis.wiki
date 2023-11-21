@@ -4,6 +4,10 @@ In the **post-GWAS analysis**, therefore, the first step will be to obtain the g
 
 1. [get genes from SNPs](Getting-genes)  
 
+Once we have a list of gene symbols/names, we can get their functional annotations:
+
+2. [get functional annotations](Functional-annotations)
+
 The gene functional analysis repository
 
 - [GO enrichment analysis](GO_enrichment)
