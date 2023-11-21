@@ -8,6 +8,6 @@ To use `get_Genes_From_SNP.R` you need to open it and modify the configuration p
 - outfile: name/path to output file
 - biomart_db: usually **"ensembl"** (other possible values include: *genes*, *snps*, *regulation*)
 - mirror_db: mirror to connect to in case the default `www.ensembl.org` is out of service (e.g. `uswest.ensembl.org`)
-- ensembl_genome: the species database to use (e.g. oaries_gene_ensembl)
-- window
+- ensembl_genome: the species database to use (e.g. `hsapiens_gene_ensembl`, `oaries_gene_ensembl`, `btaurus_gene_ensembl`)
+- window: window, in bps, around SNPs, where to look for genes (e.g. window = 50000 $\rightarrow$ looking for genes in [SNP-50kb, SNP+50kb]) 
 
